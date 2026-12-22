@@ -1,53 +1,121 @@
-<picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="./perfil-assets/atlas.png">
-  <img src="./perfil-assets/atlas.gif" width="100%" alt="Rubén Villarrubia · Desarrollo full stack, IA y sistemas distribuidos. Un globo animado conecta nodos mediante rutas orbitales.">
-</picture>
-
-**Fuengirola, Málaga** · *Abierto a oportunidades profesionales*
+<p>
+<a href="https://rubenvg16.github.io/portfolio">
+  <img src="./assets/hero.svg" width="100%" alt="Rubén Villarrubia. Desarrollador full stack con Angular, NestJS y Spring Boot. Fuengirola, Málaga.">
+</a>
+</p>
 
 **Desarrollo aplicaciones web de extremo a extremo.** Trabajo con Angular en la interfaz y con NestJS o Spring Boot en el backend.
 
 Me interesa especialmente lo que ocurre entre servicios: cómo comparten datos y dónde un modelo de lenguaje puede aportar algo útil.
 
-[![Portafolio](https://img.shields.io/badge/Portafolio-90F5CE?style=for-the-badge&logo=googlechrome&logoColor=102D38)](https://rubenvg16.github.io/portfolio)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-153943?style=for-the-badge)](https://www.linkedin.com/in/ruben-villarrubia-gutierrez-0725a4302/)
-[![Correo](https://img.shields.io/badge/Correo-FF9677?style=for-the-badge&logo=gmail&logoColor=102D38)](mailto:rubenvillarrubiagutierrez@gmail.com)
+Ahora mismo estoy **abierto a oportunidades profesionales**.
 
-## 01 / Proyecto destacado
+<p>
+  <a href="https://rubenvg16.github.io/portfolio"><img src="./assets/btn-portafolio.svg" height="36" alt="Ver portafolio"></a>&nbsp;
+  <a href="https://www.linkedin.com/in/ruben-villarrubia-gutierrez-0725a4302/"><img src="./assets/btn-linkedin.svg" height="36" alt="LinkedIn"></a>&nbsp;
+  <a href="#contacto"><img src="./assets/btn-correo.svg" height="36" alt="Correo"></a>
+</p>
 
-[![Procheck · Aplicación web con NestJS y Angular. Abrir el repositorio.](./perfil-assets/procheck.png)](https://github.com/rubenvg16/Procheck)
+## Proyectos
 
-**Procheck** es una aplicación web que desarrollé en un entorno empresarial. La interfaz en **Angular** consume una API en **NestJS**; **TypeScript** es el lenguaje común a ambos lados.
+<a href="https://github.com/rubenvg16/NX5ControlPanel">
+  <img src="./assets/nx5.svg" width="100%" alt="Pantallas de NX5 Control Panel: tablón de tareas, calendario y redes.">
+</a>
 
-[Explorar el código de Procheck →](https://github.com/rubenvg16/Procheck)
+### [NX5 Control Panel](https://github.com/rubenvg16/NX5ControlPanel)
 
-## 02 / Áreas de trabajo
+El panel privado de un equipo de League of Legends: tareas, calendario, documentos y avisos en un solo sitio.
 
-<picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="./perfil-assets/traza.png">
-  <img src="./perfil-assets/traza.gif" width="100%" alt="De la interfaz a la API.">
-</picture>
+- Los cambios de cada miembro llegan al resto sin recargar
+- Entrada con Google, solo para cuentas invitadas
+- Recordatorios en el móvil y tareas que se mueven arrastrando o con el teclado
 
-- **Inteligencia artificial** — Integro modelos de lenguaje y agentes en flujos de trabajo.
-- **Sistemas distribuidos** — Diseño APIs y organizo servicios en contenedores con Docker.
-- **Desarrollo full stack** — Conecto lo que ve el usuario con la lógica y los datos que hay detrás.
+<p>
+  <img src="./assets/flujo-nx5.svg" width="100%" alt="Ana entra con Google y mueve una tarea; el servidor Node.js la guarda en SQLite y avisa al momento a todo el equipo.">
+</p>
 
-## 03 / Caja de herramientas
+`Node.js` `SQLite` `JavaScript` `SSE` `Web Push`
 
-**01 / Backend**  
-![NestJS, Spring Boot, Java, TypeScript y JavaScript](https://skillicons.dev/icons?i=nestjs,spring,java,ts,js&theme=dark)
+<br>
 
-**02 / Frontend**  
-![Angular, HTML, Sass, Bootstrap y Tailwind CSS](https://skillicons.dev/icons?i=angular,html,sass,bootstrap,tailwind&theme=dark)
+<p>
+  <img src="./assets/overlay-lol.svg" width="100%" alt="Overlay de League of Legends: aviso de pentakill, vista completa y picks y bans.">
+</p>
 
-**03 / Infraestructura y datos**  
-![Docker, PostgreSQL, Git y Linux](https://skillicons.dev/icons?i=docker,postgres,git,linux&theme=dark)
+### Overlay para League of Legends
 
----
+Convierte una partida o una repetición en una retransmisión: oculta la interfaz del juego y dibuja encima un marcador propio, listo para OBS.
 
-<picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="./perfil-assets/marea.png">
-  <img src="./perfil-assets/marea.gif" width="100%" alt="">
-</picture>
+- Marcador, avisos de objetivos, gráficas de oro y picks y bans
+- Pantalla de realización con atajos de teclado
+- Vuelos de cámara automáticos y solo API locales de Riot, sin leer la memoria del juego
 
-[Ver más proyectos](https://github.com/rubenvg16?tab=repositories) · [Escribirme por correo](mailto:rubenvillarrubiagutierrez@gmail.com)
+<p>
+  <img src="./assets/flujo-overlay.svg" width="100%" alt="Tres capas apiladas: la partida, el overlay que dibujan Electron y Node.js, y la emisión que retransmite OBS.">
+</p>
+
+`Electron` `Node.js` `JavaScript` `SSE` `OBS`
+
+<br>
+
+<a href="https://github.com/rubenvg16/Procheck">
+  <img src="./assets/procheck.svg" width="100%" alt="Pantallas de Procheck: gestión de listas, edición de una lista y registro.">
+</a>
+
+### [Procheck](https://github.com/rubenvg16/Procheck)
+
+Aplicación web de gestión de checklists que desarrollé en un entorno empresarial. La interfaz en Angular consume una API en NestJS, con TypeScript como lenguaje común a ambos lados.
+
+- Panel para crear listas y ordenarlas arrastrando
+- App propia para que cada local las rellene desde el móvil
+- Consulta de respuestas por local y fecha
+
+<p>
+  <img src="./assets/flujo-procheck.svg" width="100%" alt="La vida de una checklist: el panel la crea, la API la guarda en MySQL, el local inicia sesión, el equipo la rellena y el panel consulta las respuestas.">
+</p>
+
+`Angular` `NestJS` `TypeScript` `TypeORM` `MySQL`
+
+<br>
+
+<a href="https://github.com/rubenvg16/techfinder-pro">
+  <img src="./assets/techfinder.svg" width="100%" alt="Pantallas de TechFinder Pro: página de inicio y buscador.">
+</a>
+
+### [TechFinder Pro](https://github.com/rubenvg16/techfinder-pro)
+
+Proyecto personal: un buscador que compara precios de productos tecnológicos en varias tiendas.
+
+- Consulta las tiendas a la vez y guarda los resultados en caché
+- Filtra por tienda y precio, y señala el más barato
+- Guarda favoritos y recuerda las búsquedas recientes
+
+<p>
+  <img src="./assets/flujo-techfinder.svg" width="100%" alt="Una búsqueda consulta eBay, Google Shopping y dos catálogos de prueba a la vez y reúne los precios. Redis responde si ya se ha buscado.">
+</p>
+
+`Next.js` `React` `Supabase` `Redis` `Playwright`
+
+## Cómo trabajo
+
+- **Desarrollo full stack.** Conecto lo que ve el usuario con la lógica y los datos que hay detrás.
+- **Sistemas distribuidos.** Diseño APIs y organizo servicios en contenedores con Docker.
+- **Inteligencia artificial.** Integro modelos de lenguaje y agentes en flujos de trabajo.
+
+## Tecnologías
+
+<p>
+  <img src="./assets/stack.svg" width="100%" alt="Backend: NestJS, Spring Boot, Java, TypeScript y JavaScript. Frontend: Angular, HTML, Sass, Bootstrap y Tailwind CSS. Infraestructura y datos: Docker, PostgreSQL, Git y Linux.">
+</p>
+
+## Contacto
+
+<p>
+  <a href="https://rubenvg16.github.io/portfolio"><img src="./assets/contacto.svg" width="100%" alt="¿Trabajamos juntos? Aquí tienes mi correo."></a>
+</p>
+
+```text
+rubenvillarrubiagutierrez@gmail.com
+```
+
+<sub>El overlay no está avalado por Riot Games. League of Legends y sus imágenes son propiedad de Riot Games, Inc.</sub>
