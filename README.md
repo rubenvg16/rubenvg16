@@ -13,16 +13,15 @@ Ahora mismo estoy **abierto a oportunidades profesionales**.
 <p>
   <a href="https://rubenvg16.github.io/portfolio"><img src="./assets/btn-portafolio.svg" height="36" alt="Ver portafolio"></a>&nbsp;
   <a href="https://www.linkedin.com/in/ruben-villarrubia-gutierrez-0725a4302/"><img src="./assets/btn-linkedin.svg" height="36" alt="LinkedIn"></a>&nbsp;
-  <a href="#contacto"><img src="./assets/btn-correo.svg" height="36" alt="Correo"></a>
+  <a href="#user-content-contacto"><img src="./assets/btn-correo.svg" height="36" alt="Correo"></a>
 </p>
 
 ## Proyectos
 
-[NX5 Control Panel](#proyecto-nx5) · [Overlay para League of Legends](#proyecto-overlay) · [Procheck](#proyecto-procheck) · [TechFinder Pro](#proyecto-techfinder)
+[NX5 Control Panel](#user-content-proyecto-nx5) · [Overlay para League of Legends](#user-content-proyecto-overlay) · [Procheck](#user-content-proyecto-procheck) · [TechFinder Pro](#user-content-proyecto-techfinder)
 
-<br>
+<a name="proyecto-nx5"></a><br>
 
-<a name="proyecto-nx5"></a>
 <h3><a href="https://github.com/rubenvg16/NX5ControlPanel"><img src="./assets/titulo-nx5.svg" width="100%" alt="NX5 Control Panel"></a></h3>
 
 El panel privado de un equipo de League of Legends: tareas, calendario, documentos y avisos en un solo sitio.
@@ -41,9 +40,8 @@ El panel privado de un equipo de League of Legends: tareas, calendario, document
 
 **[Ver el código de NX5 Control Panel](https://github.com/rubenvg16/NX5ControlPanel)**
 
-<br>
+<a name="proyecto-overlay"></a><br>
 
-<a name="proyecto-overlay"></a>
 <h3><img src="./assets/titulo-overlay.svg" width="100%" alt="Overlay para League of Legends"></h3>
 
 Convierte una partida o una repetición en una retransmisión: oculta la interfaz del juego y dibuja encima un marcador propio, listo para OBS.
@@ -60,9 +58,8 @@ Convierte una partida o una repetición en una retransmisión: oculta la interfa
 
 <p><img src="./assets/flujo-overlay.svg" width="100%" alt="Tres capas apiladas: la partida, el overlay que dibujan Electron y Node.js, y la emisión que retransmite OBS."></p>
 
-<br>
+<a name="proyecto-procheck"></a><br>
 
-<a name="proyecto-procheck"></a>
 <h3><a href="https://github.com/rubenvg16/Procheck"><img src="./assets/titulo-procheck.svg" width="100%" alt="Procheck"></a></h3>
 
 Aplicación web de gestión de checklists que desarrollé en un entorno empresarial. La interfaz en Angular consume una API en NestJS, con TypeScript como lenguaje común a ambos lados.
@@ -81,9 +78,8 @@ Aplicación web de gestión de checklists que desarrollé en un entorno empresar
 
 **[Ver el código de Procheck](https://github.com/rubenvg16/Procheck)**
 
-<br>
+<a name="proyecto-techfinder"></a><br>
 
-<a name="proyecto-techfinder"></a>
 <h3><a href="https://github.com/rubenvg16/techfinder-pro"><img src="./assets/titulo-techfinder.svg" width="100%" alt="TechFinder Pro"></a></h3>
 
 Proyecto personal: un buscador que compara precios de productos tecnológicos en varias tiendas.
