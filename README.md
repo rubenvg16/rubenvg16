@@ -18,83 +18,91 @@ Ahora mismo estoy **abierto a oportunidades profesionales**.
 
 ## Proyectos
 
-<a href="https://github.com/rubenvg16/NX5ControlPanel">
-  <img src="./assets/nx5.svg" width="100%" alt="Pantallas de NX5 Control Panel: tablón de tareas, calendario y redes.">
-</a>
+[NX5 Control Panel](#proyecto-nx5) · [Overlay para League of Legends](#proyecto-overlay) · [Procheck](#proyecto-procheck) · [TechFinder Pro](#proyecto-techfinder)
 
-### [NX5 Control Panel](https://github.com/rubenvg16/NX5ControlPanel)
+<br>
+
+<a name="proyecto-nx5"></a>
+<h3><a href="https://github.com/rubenvg16/NX5ControlPanel"><img src="./assets/titulo-nx5.svg" width="100%" alt="NX5 Control Panel"></a></h3>
 
 El panel privado de un equipo de League of Legends: tareas, calendario, documentos y avisos en un solo sitio.
+
+`Node.js` `SQLite` `JavaScript` `SSE` `Web Push`
+
+<p><a href="https://github.com/rubenvg16/NX5ControlPanel"><img src="./assets/nx5.svg" width="100%" alt="Pantallas de NX5 Control Panel: tablón de tareas, calendario y redes."></a></p>
 
 - Los cambios de cada miembro llegan al resto sin recargar
 - Entrada con Google, solo para cuentas invitadas
 - Recordatorios en el móvil y tareas que se mueven arrastrando o con el teclado
 
-<p>
-  <img src="./assets/flujo-nx5.svg" width="100%" alt="Ana entra con Google y mueve una tarea; el servidor Node.js la guarda en SQLite y avisa al momento a todo el equipo.">
-</p>
+#### Cómo funciona
 
-`Node.js` `SQLite` `JavaScript` `SSE` `Web Push`
+<p><img src="./assets/flujo-nx5.svg" width="100%" alt="Ana entra con Google y mueve una tarea; el servidor Node.js la guarda en SQLite y avisa al momento a todo el equipo."></p>
+
+**[Ver el código de NX5 Control Panel](https://github.com/rubenvg16/NX5ControlPanel)**
 
 <br>
 
-<p>
-  <img src="./assets/overlay-lol.svg" width="100%" alt="Overlay de League of Legends: aviso de pentakill, vista completa y picks y bans.">
-</p>
-
-### Overlay para League of Legends
+<a name="proyecto-overlay"></a>
+<h3><img src="./assets/titulo-overlay.svg" width="100%" alt="Overlay para League of Legends"></h3>
 
 Convierte una partida o una repetición en una retransmisión: oculta la interfaz del juego y dibuja encima un marcador propio, listo para OBS.
+
+`Electron` `Node.js` `JavaScript` `SSE` `OBS`
+
+<p><img src="./assets/overlay-lol.svg" width="100%" alt="Overlay de League of Legends: aviso de pentakill, vista completa y picks y bans."></p>
 
 - Marcador, avisos de objetivos, gráficas de oro y picks y bans
 - Pantalla de realización con atajos de teclado
 - Vuelos de cámara automáticos y solo API locales de Riot, sin leer la memoria del juego
 
-<p>
-  <img src="./assets/flujo-overlay.svg" width="100%" alt="Tres capas apiladas: la partida, el overlay que dibujan Electron y Node.js, y la emisión que retransmite OBS.">
-</p>
+#### Cómo funciona
 
-`Electron` `Node.js` `JavaScript` `SSE` `OBS`
+<p><img src="./assets/flujo-overlay.svg" width="100%" alt="Tres capas apiladas: la partida, el overlay que dibujan Electron y Node.js, y la emisión que retransmite OBS."></p>
 
 <br>
 
-<a href="https://github.com/rubenvg16/Procheck">
-  <img src="./assets/procheck.svg" width="100%" alt="Pantallas de Procheck: gestión de listas, edición de una lista y registro.">
-</a>
-
-### [Procheck](https://github.com/rubenvg16/Procheck)
+<a name="proyecto-procheck"></a>
+<h3><a href="https://github.com/rubenvg16/Procheck"><img src="./assets/titulo-procheck.svg" width="100%" alt="Procheck"></a></h3>
 
 Aplicación web de gestión de checklists que desarrollé en un entorno empresarial. La interfaz en Angular consume una API en NestJS, con TypeScript como lenguaje común a ambos lados.
+
+`Angular` `NestJS` `TypeScript` `TypeORM` `MySQL`
+
+<p><a href="https://github.com/rubenvg16/Procheck"><img src="./assets/procheck.svg" width="100%" alt="Pantallas de Procheck: gestión de listas, edición de una lista y registro."></a></p>
 
 - Panel para crear listas y ordenarlas arrastrando
 - App propia para que cada local las rellene desde el móvil
 - Consulta de respuestas por local y fecha
 
-<p>
-  <img src="./assets/flujo-procheck.svg" width="100%" alt="La vida de una checklist: el panel la crea, la API la guarda en MySQL, el local inicia sesión, el equipo la rellena y el panel consulta las respuestas.">
-</p>
+#### Cómo funciona
 
-`Angular` `NestJS` `TypeScript` `TypeORM` `MySQL`
+<p><img src="./assets/flujo-procheck.svg" width="100%" alt="La vida de una checklist: el panel la crea, la API la guarda en MySQL, el local inicia sesión, el equipo la rellena y el panel consulta las respuestas."></p>
+
+**[Ver el código de Procheck](https://github.com/rubenvg16/Procheck)**
 
 <br>
 
-<a href="https://github.com/rubenvg16/techfinder-pro">
-  <img src="./assets/techfinder.svg" width="100%" alt="Pantallas de TechFinder Pro: página de inicio y buscador.">
-</a>
-
-### [TechFinder Pro](https://github.com/rubenvg16/techfinder-pro)
+<a name="proyecto-techfinder"></a>
+<h3><a href="https://github.com/rubenvg16/techfinder-pro"><img src="./assets/titulo-techfinder.svg" width="100%" alt="TechFinder Pro"></a></h3>
 
 Proyecto personal: un buscador que compara precios de productos tecnológicos en varias tiendas.
+
+`Next.js` `React` `Supabase` `Redis` `Playwright`
+
+<p><a href="https://github.com/rubenvg16/techfinder-pro"><img src="./assets/techfinder.svg" width="100%" alt="Pantallas de TechFinder Pro: página de inicio y buscador."></a></p>
 
 - Consulta las tiendas a la vez y guarda los resultados en caché
 - Filtra por tienda y precio, y señala el más barato
 - Guarda favoritos y recuerda las búsquedas recientes
 
-<p>
-  <img src="./assets/flujo-techfinder.svg" width="100%" alt="Una búsqueda consulta eBay, Google Shopping y dos catálogos de prueba a la vez y reúne los precios. Redis responde si ya se ha buscado.">
-</p>
+#### Cómo funciona
 
-`Next.js` `React` `Supabase` `Redis` `Playwright`
+<p><img src="./assets/flujo-techfinder.svg" width="100%" alt="Una búsqueda consulta eBay, Google Shopping y dos catálogos de prueba a la vez y reúne los precios. Redis responde si ya se ha buscado."></p>
+
+**[Ver el código de TechFinder Pro](https://github.com/rubenvg16/techfinder-pro)**
+
+<br>
 
 ## Cómo trabajo
 
